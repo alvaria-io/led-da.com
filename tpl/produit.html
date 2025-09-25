@@ -1,0 +1,128 @@
+ <meta charset="UTF-8">
+<script src="https://cdn.tailwindcss.com"></script>
+<div class="max-w-5xl mx-auto p-4 sm:p-6 bg-white rounded-lg shadow">
+
+  <!-- Image produit -->
+  <div class="flex flex-col items-center mb-6">
+    <img src="https://via.placeholder.com/400x400.png?text=Photo+Produit" 
+         alt="Produit" 
+         class="w-72 h-72 sm:w-80 sm:h-80 object-contain mb-4">
+    <div class="flex space-x-3">
+      <img src="https://via.placeholder.com/80x80.png?text=Mini1" 
+           alt="Miniature 1" 
+           class="w-20 h-20 object-contain border rounded-lg cursor-pointer">
+      <img src="https://via.placeholder.com/80x80.png?text=Mini2" 
+           alt="Miniature 2" 
+           class="w-20 h-20 object-contain border rounded-lg cursor-pointer">
+    </div>
+  </div>
+
+  <h1 class="text-xl sm:text-2xl font-bold text-center mb-6 leading-snug">
+    Ampoule DECO LED ST64 Doré/neige 0,5W E27
+  </h1>
+
+  <!-- Infos -->
+  <div class="mb-4 text-gray-600 text-sm sm:text-base text-center sm:text-left">
+    <span class="font-semibold">UGS</span> 98765  
+    <span class="ml-0 sm:ml-4 block sm:inline">Catégorie AMPOULES</span>
+  </div>
+
+  <!-- Prix -->
+  <div class="flex flex-col sm:flex-row items-center sm:items-baseline justify-center sm:justify-start space-y-2 sm:space-y-0 sm:space-x-3 mb-6">
+    <div class="text-gray-400 line-through text-lg">7,99 €</div>
+    <div class="text-red-600 font-bold text-2xl">3,59 € TTC</div>
+  </div>
+
+  <!-- Ajout panier -->
+  <div class="flex flex-col sm:flex-row items-center sm:space-x-3 mb-6 space-y-3 sm:space-y-0">
+    <input type="number" value="1" min="1" 
+           class="w-20 border rounded-lg px-3 py-2 text-center text-lg">
+    <button class="w-full sm:w-auto bg-yellow-400 text-black font-semibold px-6 py-3 rounded-lg inline-flex items-center justify-center hover:bg-yellow-500 transition">
+      <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-1.35 2.7a1 1 0 00.9 1.5H19m-12 4a1 1 0 110-2 1 1 0 010 2zm10 0a1 1 0 110-2 1 1 0 010 2z"/>
+      </svg>
+      Ajouter au panier
+    </button>
+  </div>
+
+  <!-- Stock -->
+  <div class="text-green-600 mb-8 text-center sm:text-left font-medium">
+    Plus que 12 en stock
+  </div>
+
+  <!-- Fiche technique -->
+  <h2 class="text-lg sm:text-xl font-bold mb-4">FICHE TECHNIQUE</h2>
+  <div class="border rounded-lg overflow-hidden text-sm sm:text-base">
+    <div class="grid grid-cols-2 odd:bg-gray-100 px-4 py-3">
+      <div class="font-medium">Forme</div>
+      <div class="text-right italic">ST64</div>
+    </div>
+    <div class="grid grid-cols-2 px-4 py-3">
+      <div class="font-medium">Culot</div>
+      <div class="text-right italic">E27</div>
+    </div>
+    <div class="grid grid-cols-2 odd:bg-gray-100 px-4 py-3">
+      <div class="font-medium">Garantie</div>
+      <div class="text-right italic">2 ans</div>
+    </div>
+    <div class="grid grid-cols-2 px-4 py-3">
+      <div class="font-medium">Fonction</div>
+      <div class="text-right italic">Décoration</div>
+    </div>
+    <div class="grid grid-cols-2 odd:bg-gray-100 px-4 py-3">
+      <div class="font-medium">Finition</div>
+      <div class="text-right italic">Verre doré</div>
+    </div>
+  </div>
+</div>
+
+<!-- Produits similaires -->
+<div class="max-w-5xl mx-auto mt-12 px-4">
+  <h2 class="text-xl sm:text-2xl font-bold mb-6 text-center sm:text-left">Produits similaires</h2>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+    <div class="bg-white rounded-lg shadow p-4 flex flex-col items-center">
+      <img src="https://via.placeholder.com/200x200.png?text=Produit+1" alt="Produit 1" class="w-40 h-40 object-contain mb-4">
+      <h3 class="text-center text-sm sm:text-base font-medium mb-2 leading-snug">
+        AMPOULE LED FILAMENT<br>4000K 7W 1521 LUMEN B22
+      </h3>
+      <div class="text-yellow-600 font-bold mb-3">9,00 € TTC</div>
+      <button class="w-full bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-4 py-2 rounded-lg">
+        Ajouter au panier
+      </button>
+    </div>
+
+    <div class="bg-white rounded-lg shadow p-4 flex flex-col items-center">
+      <img src="https://via.placeholder.com/200x200.png?text=Produit+2" alt="Produit 2" class="w-40 h-40 object-contain mb-4">
+      <h3 class="text-center text-sm sm:text-base font-medium mb-2 leading-snug">
+        AMPOULE LED FILAMENT<br>3000K 3,8W 806 LUMEN E27
+      </h3>
+      <div class="text-yellow-600 font-bold mb-3">6,50 € TTC</div>
+      <button class="w-full bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-4 py-2 rounded-lg">
+        Ajouter au panier
+      </button>
+    </div>
+
+    <div class="bg-white rounded-lg shadow p-4 flex flex-col items-center">
+      <img src="https://via.placeholder.com/200x200.png?text=Produit+3" alt="Produit 3" class="w-40 h-40 object-contain mb-4">
+      <h3 class="text-center text-sm sm:text-base font-medium mb-2 leading-snug">
+        AMPOULE LED DECO<br>2700K 4W STYLE RÉTRO
+      </h3>
+      <div class="text-yellow-600 font-bold mb-3">7,20 € TTC</div>
+      <button class="w-full bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-4 py-2 rounded-lg">
+        Ajouter au panier
+      </button>
+    </div>
+
+    <div class="bg-white rounded-lg shadow p-4 flex flex-col items-center">
+      <img src="https://via.placeholder.com/200x200.png?text=Produit+4" alt="Produit 4" class="w-40 h-40 object-contain mb-4">
+      <h3 class="text-center text-sm sm:text-base font-medium mb-2 leading-snug">
+        AMPOULE LED SPHÈRE<br>6000K 5W 500 LUMEN
+      </h3>
+      <div class="text-yellow-600 font-bold mb-3">5,90 € TTC</div>
+      <button class="w-full bg-yellow-400 hover:bg-yellow-500 text-black font-semibold px-4 py-2 rounded-lg">
+        Ajouter au panier
+      </button>
+    </div>
+  </div>
+</div>
